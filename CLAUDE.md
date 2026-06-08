@@ -2,19 +2,19 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Status
+## 현재 상태
 
-This repository is currently **empty** — there is no source code, build configuration, or
-commit history yet. This file is a starter stub to be expanded once the project takes shape.
+이 저장소는 현재 **비어 있습니다** — 소스 코드, 빌드 설정, 커밋 히스토리가 아직 없습니다.
+이 문서는 프로젝트가 구체화되면 확장할 시작용 stub입니다.
 
-## How to expand this file
+## 이 문서를 확장하는 방법
 
-When code is added, replace this stub with concrete guidance covering:
+코드가 추가되면 이 stub을 다음 내용을 담은 구체적인 가이드로 교체하세요.
 
-- **Build / run / test commands** — including how to run a single test.
-- **Architecture & structure** — the big-picture design that requires reading multiple files
-  to understand, not a file-by-file listing.
-- **Project-specific conventions** — anything non-obvious that future sessions should follow.
+- **빌드 / 실행 / 테스트 명령어** — 단일 테스트를 실행하는 방법 포함.
+- **아키텍처 및 구조** — 파일 하나하나의 나열이 아니라, 여러 파일을 함께 읽어야
+  이해할 수 있는 큰 그림의 설계.
+- **프로젝트 고유 관례** — 향후 세션이 따라야 할, 자명하지 않은 사항들.
 
-Re-running the `/init` workflow once real code exists will regenerate this content from the
-actual codebase.
+실제 코드가 생긴 뒤 `/init` 워크플로를 다시 실행하면 실제 코드베이스를 기반으로
+이 내용이 재생성됩니다.
